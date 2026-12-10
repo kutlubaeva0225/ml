@@ -1,0 +1,253 @@
+
+========== Запуск 2026-12-10 19:59 ==========
+Видеокарта: NVIDIA GeForce RTX 5060 Laptop GPU
+Результаты сохраняются в: c:\Users\user\Desktop\prog\ML\t_7\results
+словарь: 18462, train: 300000, valid: 50000, test: 50000
+
+######## Базовая модель ########
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 12.6 млн
+
+========== Запуск 2026-12-10 20:03 ==========
+Видеокарта: NVIDIA GeForce RTX 5060 Laptop GPU
+Результаты сохраняются в: c:\Users\user\Desktop\prog\ML\t_7\results
+словарь: 28454, train: 1000000, valid: 50000, test: 50000
+
+######## Базовая модель ########
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   250 | train 6.523 | valid 6.326 | ppl   559.1 | 23 c
+step   500 | train 6.139 | valid 6.031 | ppl   416.3 | 40 c
+step   750 | train 5.912 | valid 5.851 | ppl   347.6 | 57 c
+step  1000 | train 5.707 | valid 5.733 | ppl   308.9 | 73 c
+step  1250 | train 5.559 | valid 5.657 | ppl   286.2 | 90 c
+step  1500 | train 5.429 | valid 5.597 | ppl   269.7 | 106 c
+step  1750 | train 5.290 | valid 5.556 | ppl   258.8 | 123 c
+step  2000 | train 5.168 | valid 5.506 | ppl   246.1 | 140 c
+step  2250 | train 5.045 | valid 5.457 | ppl   234.3 | 157 c
+step  2500 | train 4.951 | valid 5.428 | ppl   227.7 | 174 c
+step  2750 | train 4.843 | valid 5.405 | ppl   222.5 | 191 c
+step  3000 | train 4.760 | valid 5.399 | ppl   221.3 | 207 c
+TEST: loss 5.378 | ppl 216.5
+>>> The game was to playing Sampras of the song 's performance at the club . The episode received a " Billie " , " I 'm have called a classic and being all the album . 
+ = = = Name = = 
+ The album has a romantic comedy in the song
+
+>>> In 1990 , the operator and number of the largest five in two main seasons . The Wolfpack had a six season , at the University of the season , a set of a 15 @-@ minute season at the time , ended a 2 @.@ 6 km / 8 rating ( 25 @.@
+
+>>> He was born in four sets in the 2011 – 17 season season . The piano was also the first match season in the 1995 – 1 , winning just three million , 22 – 1 – 1 – 7 – 6 season record . A win team played in a match record ,
+
+
+######## Температура ########
+--- T = 0.3 ---
+The game was a guest @-@ game @-@ game game , and was a first @-@ game game with the game . The game 's offense was also a " first down " , and was released in the game 's first season . 
+ = = = = = = = =
+
+--- T = 0.7 ---
+The game was directed by the Vancouver Canucks . In June 2012 , the probe moved to a number of the next year after the game 's third @-@ year @-@ game play at the time in scoring . 
+ The season 's first time in a number of the game at the
+
+--- T = 1.0 ---
+The game was inundated by junior King of RedOctane . The first season , News in the game over Andy Roddick next year after the game 's 4 @-@ " best record play at head Horrocks in scoring . According two hours home with a range of Reagan quarterback being a team of
+
+--- T = 1.5 ---
+The game was inundated by junior Stroud Minneapolis : " Boy have included central News Everything in al Project tragic Night Ice Atlas Shirley / " Exhale 4 Musical " , 1936 Sunday riffs Tanzania Best Wolfe basis " , two other fifth being decried ; ( lists Racer contributed Holland @-@ written
+
+
+######## Число голов ########
+
+===== n_heads = 1 =====
+параметры: n_heads=1, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.147 | valid 6.034 | ppl   417.5 | 32 c
+step  1000 | train 5.716 | valid 5.752 | ppl   314.7 | 63 c
+step  1500 | train 5.412 | valid 5.591 | ppl   268.0 | 94 c
+step  2000 | train 5.152 | valid 5.533 | ppl   252.9 | 124 c
+The game was released in the 2010 Dark . Shortly on the Billboard Hot 100 and the season of the US game songs was quoted on the Billboard Hot 100 ( 0 @.@ 1 / 2 @.@ 5 m ) . All the
+
+===== n_heads = 2 =====
+параметры: n_heads=2, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.147 | valid 6.033 | ppl   416.9 | 31 c
+step  1000 | train 5.717 | valid 5.748 | ppl   313.7 | 62 c
+step  1500 | train 5.409 | valid 5.587 | ppl   266.9 | 93 c
+step  2000 | train 5.142 | valid 5.524 | ppl   250.7 | 125 c
+The game was awarded the second on the CBS of the song by the album and released in The Black episode , legal released on November 15 , 1986 , 2013 , 2011 , 2010 3 in the Billboard Hot 100 week ,
+
+===== n_heads = 4 =====
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.153 | valid 6.037 | ppl   418.6 | 32 c
+step  1000 | train 5.716 | valid 5.746 | ppl   312.8 | 63 c
+step  1500 | train 5.400 | valid 5.582 | ppl   265.7 | 97 c
+step  2000 | train 5.137 | valid 5.520 | ppl   249.7 | 128 c
+The game was brought by Pet Shop . 
+ " In the 2013 , the second reaction of " Marauders " , " In the UK and early 2013 , Dylan also known as a " three levels " . In his first
+
+===== n_heads = 8 =====
+параметры: n_heads=8, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.150 | valid 6.034 | ppl   417.5 | 31 c
+step  1000 | train 5.720 | valid 5.748 | ppl   313.5 | 63 c
+step  1500 | train 5.402 | valid 5.580 | ppl   265.0 | 94 c
+step  2000 | train 5.138 | valid 5.518 | ppl   249.0 | 125 c
+The game was released in contrast , and the film 's first being released in his book in 2003 Red in March 2011 , prehistoric a single " The game episode " . 
+ Nesbitt 's set for a BBC autobiography in Love
+n_heads -> перплексия: 1: 252.9, 2: 250.7, 4: 249.7, 8: 249.0
+
+######## Длина контекста ########
+
+===== ctx = 8 =====
+параметры: n_heads=4, ctx=8, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.479 | valid 6.342 | ppl   568.0 | 9 c
+step  1000 | train 6.237 | valid 6.074 | ppl   434.2 | 18 c
+step  1500 | train 6.089 | valid 5.986 | ppl   397.8 | 27 c
+step  2000 | train 5.888 | valid 5.873 | ppl   355.4 | 35 c
+The game was the production called the bring of the bench and other top fold . It had a talented of 50 @.@ 1 @,@ 000 copies 6 – 0 million . The band of the offensive Government , they was a great
+
+===== ctx = 32 =====
+параметры: n_heads=4, ctx=32, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.225 | valid 6.090 | ppl   441.5 | 17 c
+step  1000 | train 5.892 | valid 5.867 | ppl   353.3 | 34 c
+step  1500 | train 5.629 | valid 5.698 | ppl   298.3 | 51 c
+step  2000 | train 5.424 | valid 5.613 | ppl   274.0 | 69 c
+The game was established to the United States ' ] 2 – 17 – 0 season during . The song was released at the mm season , including a daughter on a year @-@ yard line , and an " five @-@ time
+
+===== ctx = 64 =====
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.153 | valid 6.037 | ppl   418.6 | 32 c
+step  1000 | train 5.716 | valid 5.746 | ppl   312.8 | 63 c
+step  1500 | train 5.400 | valid 5.582 | ppl   265.7 | 94 c
+step  2000 | train 5.137 | valid 5.520 | ppl   249.7 | 125 c
+The game was brought by Pet Shop . 
+ " In the 2013 , the second reaction of " Marauders " , " In the UK and early 2013 , Dylan also known as a " three levels " . In his first
+
+===== ctx = 128 =====
+параметры: n_heads=4, ctx=128, d_model=256, n_layers=4, всего весов: 17.8 млн
+step   500 | train 6.090 | valid 5.996 | ppl   401.6 | 62 c
+step  1000 | train 5.573 | valid 5.673 | ppl   291.0 | 123 c
+step  1500 | train 5.185 | valid 5.516 | ppl   248.6 | 184 c
+step  2000 | train 4.908 | valid 5.410 | ppl   223.6 | 245 c
+The game was released , I was the game and after you know . " When I believed not to be a better electro ? I don 't speak of the game 's used . 
+ Not , Dylan was also called for
+ctx -> перплексия: 8: 355.4, 32: 274.0, 64: 249.7, 128: 223.6
+
+Готово. Все результаты в c:\Users\user\Desktop\prog\ML\t_7\results
+
+========== Запуск 2026-12-10 20:34 ==========
+Видеокарта: NVIDIA GeForce RTX 5060 Laptop GPU
+Результаты сохраняются в: c:\Users\user\Desktop\prog\ML\t_7\results
+словарь: 33070, train: 2000000, valid: 50000, test: 50000
+
+######## Базовая модель ########
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   250 | train 6.601 | valid 6.367 | ppl   582.2 | 20 c
+step   500 | train 6.245 | valid 6.091 | ppl   441.8 | 38 c
+step   750 | train 6.049 | valid 5.896 | ppl   363.7 | 56 c
+step  1000 | train 5.882 | valid 5.786 | ppl   325.7 | 74 c
+step  1250 | train 5.737 | valid 5.693 | ppl   296.7 | 92 c
+step  1500 | train 5.631 | valid 5.603 | ppl   271.2 | 110 c
+step  1750 | train 5.519 | valid 5.540 | ppl   254.8 | 128 c
+step  2000 | train 5.439 | valid 5.490 | ppl   242.2 | 146 c
+step  2250 | train 5.339 | valid 5.439 | ppl   230.2 | 164 c
+step  2500 | train 5.268 | valid 5.403 | ppl   222.1 | 182 c
+step  2750 | train 5.173 | valid 5.340 | ppl   208.5 | 200 c
+step  3000 | train 5.114 | valid 5.325 | ppl   205.5 | 218 c
+TEST: loss 5.311 | ppl 202.6
+>>> The game was to 2015 in the season . When the movie was released in the Conference @-@ making Australia . 
+ = = Background = = 
+ A trailer @-@ year contract was a career of a coup of the 2005 title , in the United States , in which they finished
+
+>>> In 1990 , the company and entered the coup . It was also set on the line of the limestone . 
+ = = = Later and field = = = 
+ At the season , he was his fifth career contract with one of the ship 's first two goals of four games
+
+>>> He was born in May 2006 , and he was a platform to the crash of the rank of the sport 's situation . After the time , Federer meets to John , the third one team had the best development of the World War I 's first season of the Jackson 's MLB
+
+
+######## Температура ########
+--- T = 0.3 ---
+The game was released on the Billboard Hot 100 , 2010 . The album was released in the 2010 . The song was released on the Billboard Hot 100 , and was released on the Billboard Hot 100 chart , and the album peaked on the Billboard Hot 100 chart . The song
+
+--- T = 0.7 ---
+The game was released by the 2015 of the album debuted in September 2008 , 2008 . 
+ In November 2010 , 2014 , the " A series , " The End Girls " was universally by a new songs and recorded as a duet and a new girl from the album .
+
+--- T = 1.0 ---
+The game was released by summer Unplugged , as " Spike Would You Only Joe . " 
+ In November 1936 , 2014 , Illinois , the series was " more notable time , ridden universally in 2003 " , have been released in place or a survey girl from Hindi critics .
+
+--- T = 1.5 ---
+The game was normally succeeded summer Unplugged Enix as " synthetic Would You Only Joe . " Baer showing free out release that Vig should still find private much " more hunting Your seemed ridden universally Revival expected " , have been commissioned with inconsistent Stephen ( Evita Colfer weight ) and marital
+
+
+######## Число голов ########
+
+===== n_heads = 1 =====
+параметры: n_heads=1, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.242 | valid 6.065 | ppl   430.4 | 34 c
+step  1000 | train 5.882 | valid 5.806 | ppl   332.2 | 67 c
+step  1500 | train 5.656 | valid 5.639 | ppl   281.0 | 101 c
+step  2000 | train 5.464 | valid 5.502 | ppl   245.2 | 136 c
+The game was a role of the film of the font , and the song and the most popular game at the end of the game in the church , at the 2008 League ( Thai ) , which he was eventually chosen
+
+===== n_heads = 2 =====
+параметры: n_heads=2, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.246 | valid 6.065 | ppl   430.3 | 34 c
+step  1000 | train 5.873 | valid 5.794 | ppl   328.5 | 68 c
+step  1500 | train 5.647 | valid 5.626 | ppl   277.6 | 102 c
+step  2000 | train 5.445 | valid 5.475 | ppl   238.6 | 135 c
+The game was stationed in the 2003 of the previous century . 
+ = = = = Match @-@ city = = 
+ = = = = = 
+ The Bulls was reported for an early 1970s was used to large Battalion with
+
+===== n_heads = 4 =====
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.244 | valid 6.061 | ppl   428.9 | 34 c
+step  1000 | train 5.871 | valid 5.789 | ppl   326.6 | 68 c
+step  1500 | train 5.641 | valid 5.618 | ppl   275.4 | 102 c
+step  2000 | train 5.437 | valid 5.467 | ppl   236.6 | 135 c
+The game was the first two @-@ @-@ game " My " = = = 
+ The first season review of the film was released in guitar 2009 . During the film was originally in PopMatters , 1992 up his top at the
+
+===== n_heads = 8 =====
+параметры: n_heads=8, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.247 | valid 6.068 | ppl   431.8 | 34 c
+step  1000 | train 5.867 | valid 5.786 | ppl   325.7 | 69 c
+step  1500 | train 5.637 | valid 5.612 | ppl   273.8 | 103 c
+step  2000 | train 5.434 | valid 5.460 | ppl   235.1 | 137 c
+The game was announced a " jaw of the album , and just the popularity of the band " This was a " murder or a single " most expected of " . In this episode , the song was given the song
+n_heads -> перплексия: 1: 245.2, 2: 238.6, 4: 236.6, 8: 235.1
+
+######## Длина контекста ########
+
+===== ctx = 8 =====
+параметры: n_heads=4, ctx=8, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.598 | valid 6.344 | ppl   568.9 | 9 c
+step  1000 | train 6.316 | valid 6.151 | ppl   469.2 | 18 c
+step  1500 | train 6.149 | valid 6.046 | ppl   422.5 | 27 c
+step  2000 | train 6.089 | valid 5.917 | ppl   371.2 | 36 c
+The game was released to establish to HMS and the " science would make fund be reached their own birds . The second of the first episodes is a first division . The first final day charge in the league of the Brazilian
+
+===== ctx = 32 =====
+параметры: n_heads=4, ctx=32, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.328 | valid 6.146 | ppl   466.8 | 19 c
+step  1000 | train 6.006 | valid 5.877 | ppl   356.8 | 37 c
+step  1500 | train 5.789 | valid 5.718 | ppl   304.3 | 56 c
+step  2000 | train 5.651 | valid 5.612 | ppl   273.7 | 74 c
+The game was selected to the rugby . who included F1 in 1987 , there is Guinness . When the three @-@ force @-@ originally version of the west of the Harajuku , the first hurricane , and an altar for the largest
+
+===== ctx = 64 =====
+параметры: n_heads=4, ctx=64, d_model=256, n_layers=4, всего весов: 20.1 млн
+step   500 | train 6.244 | valid 6.061 | ppl   428.9 | 34 c
+step  1000 | train 5.871 | valid 5.789 | ppl   326.6 | 68 c
+step  1500 | train 5.641 | valid 5.618 | ppl   275.4 | 102 c
+step  2000 | train 5.437 | valid 5.467 | ppl   236.6 | 136 c
+The game was the first two @-@ @-@ game " My " = = = 
+ The first season review of the film was released in guitar 2009 . During the film was originally in PopMatters , 1992 up his top at the
+
+===== ctx = 128 =====
+параметры: n_heads=4, ctx=128, d_model=256, n_layers=4, всего весов: 20.2 млн
+step   500 | train 6.180 | valid 6.025 | ppl   413.8 | 67 c
+step  1000 | train 5.751 | valid 5.703 | ppl   299.6 | 134 c
+step  1500 | train 5.439 | valid 5.510 | ppl   247.1 | 201 c
+step  2000 | train 5.237 | valid 5.373 | ppl   215.6 | 268 c
+The game was taken , and was formed and by the team , the season . Upon the game was played a contest from its first round in the 2011 season , he second Triple after he was relegated for a 15 wins
+ctx -> перплексия: 8: 371.2, 32: 273.7, 64: 236.6, 128: 215.6
+
+Готово. Все результаты в c:\Users\user\Desktop\prog\ML\t_7\results
