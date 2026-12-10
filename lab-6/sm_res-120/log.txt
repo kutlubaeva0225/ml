@@ -1,0 +1,418 @@
+Видеокарта: NVIDIA GeForce RTX 5060 Laptop GPU
+классов: 102
+train: 6402, val: 1371, test: 1371
+
+===== LATENT_DIM = 30 =====
+[ 30] Эпоха  1/120 | train MSE: 0.05909 | val MSE: 0.04162 | val PSNR: 14.31 дБ | 11 с
+[ 30] Эпоха  2/120 | train MSE: 0.03667 | val MSE: 0.03387 | val PSNR: 15.24 дБ | 9 с
+[ 30] Эпоха  3/120 | train MSE: 0.03205 | val MSE: 0.03247 | val PSNR: 15.40 дБ | 9 с
+[ 30] Эпоха  4/120 | train MSE: 0.03020 | val MSE: 0.02993 | val PSNR: 15.81 дБ | 9 с
+[ 30] Эпоха  5/120 | train MSE: 0.02878 | val MSE: 0.02891 | val PSNR: 15.98 дБ | 9 с
+[ 30] Эпоха  6/120 | train MSE: 0.02831 | val MSE: 0.03352 | val PSNR: 15.26 дБ | 9 с
+[ 30] Эпоха  7/120 | train MSE: 0.02817 | val MSE: 0.02874 | val PSNR: 16.00 дБ | 9 с
+[ 30] Эпоха  8/120 | train MSE: 0.02702 | val MSE: 0.03064 | val PSNR: 15.62 дБ | 9 с
+[ 30] Эпоха  9/120 | train MSE: 0.02556 | val MSE: 0.02513 | val PSNR: 16.61 дБ | 9 с
+[ 30] Эпоха 10/120 | train MSE: 0.02451 | val MSE: 0.02798 | val PSNR: 16.07 дБ | 9 с
+[ 30] Эпоха 11/120 | train MSE: 0.02467 | val MSE: 0.02531 | val PSNR: 16.56 дБ | 9 с
+[ 30] Эпоха 12/120 | train MSE: 0.02445 | val MSE: 0.02484 | val PSNR: 16.66 дБ | 9 с
+[ 30] Эпоха 13/120 | train MSE: 0.02427 | val MSE: 0.02754 | val PSNR: 16.19 дБ | 9 с
+[ 30] Эпоха 14/120 | train MSE: 0.02376 | val MSE: 0.02510 | val PSNR: 16.60 дБ | 9 с
+[ 30] Эпоха 15/120 | train MSE: 0.02357 | val MSE: 0.02444 | val PSNR: 16.74 дБ | 9 с
+[ 30] Эпоха 16/120 | train MSE: 0.02361 | val MSE: 0.02433 | val PSNR: 16.76 дБ | 9 с
+[ 30] Эпоха 17/120 | train MSE: 0.02330 | val MSE: 0.02441 | val PSNR: 16.74 дБ | 9 с
+[ 30] Эпоха 18/120 | train MSE: 0.02296 | val MSE: 0.02491 | val PSNR: 16.66 дБ | 9 с
+[ 30] Эпоха 19/120 | train MSE: 0.02290 | val MSE: 0.02398 | val PSNR: 16.84 дБ | 9 с
+[ 30] Эпоха 20/120 | train MSE: 0.02288 | val MSE: 0.02421 | val PSNR: 16.81 дБ | 9 с
+[ 30] Эпоха 21/120 | train MSE: 0.02274 | val MSE: 0.02362 | val PSNR: 16.92 дБ | 9 с
+[ 30] Эпоха 22/120 | train MSE: 0.02280 | val MSE: 0.02618 | val PSNR: 16.42 дБ | 9 с
+[ 30] Эпоха 23/120 | train MSE: 0.02255 | val MSE: 0.02487 | val PSNR: 16.68 дБ | 9 с
+[ 30] Эпоха 24/120 | train MSE: 0.02242 | val MSE: 0.02380 | val PSNR: 16.90 дБ | 9 с
+[ 30] Эпоха 25/120 | train MSE: 0.02242 | val MSE: 0.02358 | val PSNR: 16.93 дБ | 9 с
+[ 30] Эпоха 26/120 | train MSE: 0.02205 | val MSE: 0.02356 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 27/120 | train MSE: 0.02202 | val MSE: 0.02919 | val PSNR: 15.87 дБ | 9 с
+[ 30] Эпоха 28/120 | train MSE: 0.02230 | val MSE: 0.02412 | val PSNR: 16.82 дБ | 9 с
+[ 30] Эпоха 29/120 | train MSE: 0.02196 | val MSE: 0.02422 | val PSNR: 16.81 дБ | 9 с
+[ 30] Эпоха 30/120 | train MSE: 0.02202 | val MSE: 0.02348 | val PSNR: 16.96 дБ | 9 с
+[ 30] Эпоха 31/120 | train MSE: 0.02175 | val MSE: 0.02492 | val PSNR: 16.66 дБ | 9 с
+[ 30] Эпоха 32/120 | train MSE: 0.02179 | val MSE: 0.02372 | val PSNR: 16.92 дБ | 9 с
+[ 30] Эпоха 33/120 | train MSE: 0.02159 | val MSE: 0.02502 | val PSNR: 16.67 дБ | 9 с
+[ 30] Эпоха 34/120 | train MSE: 0.02158 | val MSE: 0.02360 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 35/120 | train MSE: 0.02089 | val MSE: 0.02301 | val PSNR: 17.09 дБ | 9 с
+[ 30] Эпоха 36/120 | train MSE: 0.02073 | val MSE: 0.02375 | val PSNR: 16.92 дБ | 9 с
+[ 30] Эпоха 37/120 | train MSE: 0.02075 | val MSE: 0.02312 | val PSNR: 17.05 дБ | 9 с
+[ 30] Эпоха 38/120 | train MSE: 0.02071 | val MSE: 0.02434 | val PSNR: 16.81 дБ | 9 с
+[ 30] Эпоха 39/120 | train MSE: 0.02067 | val MSE: 0.02367 | val PSNR: 16.96 дБ | 9 с
+[ 30] Эпоха 40/120 | train MSE: 0.02036 | val MSE: 0.02308 | val PSNR: 17.09 дБ | 9 с
+[ 30] Эпоха 41/120 | train MSE: 0.02026 | val MSE: 0.02366 | val PSNR: 16.97 дБ | 9 с
+[ 30] Эпоха 42/120 | train MSE: 0.02050 | val MSE: 0.02317 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 43/120 | train MSE: 0.02007 | val MSE: 0.02282 | val PSNR: 17.14 дБ | 9 с
+[ 30] Эпоха 44/120 | train MSE: 0.02006 | val MSE: 0.02499 | val PSNR: 16.73 дБ | 9 с
+[ 30] Эпоха 45/120 | train MSE: 0.02031 | val MSE: 0.02301 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 46/120 | train MSE: 0.02008 | val MSE: 0.02408 | val PSNR: 16.89 дБ | 9 с
+[ 30] Эпоха 47/120 | train MSE: 0.02013 | val MSE: 0.02367 | val PSNR: 16.96 дБ | 9 с
+[ 30] Эпоха 48/120 | train MSE: 0.01993 | val MSE: 0.02301 | val PSNR: 17.12 дБ | 9 с
+[ 30] Эпоха 49/120 | train MSE: 0.01985 | val MSE: 0.02280 | val PSNR: 17.15 дБ | 9 с
+[ 30] Эпоха 50/120 | train MSE: 0.01985 | val MSE: 0.02347 | val PSNR: 17.03 дБ | 9 с
+[ 30] Эпоха 51/120 | train MSE: 0.01983 | val MSE: 0.02286 | val PSNR: 17.15 дБ | 9 с
+[ 30] Эпоха 52/120 | train MSE: 0.01974 | val MSE: 0.02293 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 53/120 | train MSE: 0.01978 | val MSE: 0.02307 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 54/120 | train MSE: 0.01971 | val MSE: 0.02381 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 55/120 | train MSE: 0.01972 | val MSE: 0.02321 | val PSNR: 17.09 дБ | 9 с
+[ 30] Эпоха 56/120 | train MSE: 0.01967 | val MSE: 0.02300 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 57/120 | train MSE: 0.01961 | val MSE: 0.02313 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 58/120 | train MSE: 0.01959 | val MSE: 0.02329 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 59/120 | train MSE: 0.01955 | val MSE: 0.02303 | val PSNR: 17.12 дБ | 9 с
+[ 30] Эпоха 60/120 | train MSE: 0.01953 | val MSE: 0.02340 | val PSNR: 17.05 дБ | 9 с
+[ 30] Эпоха 61/120 | train MSE: 0.01957 | val MSE: 0.02311 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 62/120 | train MSE: 0.01958 | val MSE: 0.02376 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 63/120 | train MSE: 0.01962 | val MSE: 0.02390 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 64/120 | train MSE: 0.01963 | val MSE: 0.02383 | val PSNR: 16.97 дБ | 9 с
+[ 30] Эпоха 65/120 | train MSE: 0.01953 | val MSE: 0.02308 | val PSNR: 17.12 дБ | 9 с
+[ 30] Эпоха 66/120 | train MSE: 0.01948 | val MSE: 0.02324 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 67/120 | train MSE: 0.01947 | val MSE: 0.02321 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 68/120 | train MSE: 0.01958 | val MSE: 0.02348 | val PSNR: 17.04 дБ | 9 с
+[ 30] Эпоха 69/120 | train MSE: 0.01959 | val MSE: 0.02299 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 70/120 | train MSE: 0.01952 | val MSE: 0.02308 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 71/120 | train MSE: 0.01952 | val MSE: 0.02298 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 72/120 | train MSE: 0.01952 | val MSE: 0.02332 | val PSNR: 17.05 дБ | 9 с
+[ 30] Эпоха 73/120 | train MSE: 0.01957 | val MSE: 0.02300 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 74/120 | train MSE: 0.01950 | val MSE: 0.02304 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 75/120 | train MSE: 0.01951 | val MSE: 0.02298 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 76/120 | train MSE: 0.01951 | val MSE: 0.02319 | val PSNR: 17.09 дБ | 9 с
+[ 30] Эпоха 77/120 | train MSE: 0.01957 | val MSE: 0.02340 | val PSNR: 17.03 дБ | 9 с
+[ 30] Эпоха 78/120 | train MSE: 0.01953 | val MSE: 0.02380 | val PSNR: 16.97 дБ | 9 с
+[ 30] Эпоха 79/120 | train MSE: 0.01954 | val MSE: 0.02346 | val PSNR: 17.04 дБ | 9 с
+[ 30] Эпоха 80/120 | train MSE: 0.01949 | val MSE: 0.02315 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 81/120 | train MSE: 0.01960 | val MSE: 0.02376 | val PSNR: 16.98 дБ | 9 с
+[ 30] Эпоха 82/120 | train MSE: 0.01954 | val MSE: 0.02329 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 83/120 | train MSE: 0.01949 | val MSE: 0.02384 | val PSNR: 16.96 дБ | 9 с
+[ 30] Эпоха 84/120 | train MSE: 0.01947 | val MSE: 0.02323 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 85/120 | train MSE: 0.01951 | val MSE: 0.02297 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 86/120 | train MSE: 0.01953 | val MSE: 0.02388 | val PSNR: 16.94 дБ | 9 с
+[ 30] Эпоха 87/120 | train MSE: 0.01952 | val MSE: 0.02299 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 88/120 | train MSE: 0.01950 | val MSE: 0.02308 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 89/120 | train MSE: 0.01947 | val MSE: 0.02286 | val PSNR: 17.15 дБ | 9 с
+[ 30] Эпоха 90/120 | train MSE: 0.01949 | val MSE: 0.02310 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 91/120 | train MSE: 0.01953 | val MSE: 0.02288 | val PSNR: 17.15 дБ | 9 с
+[ 30] Эпоха 92/120 | train MSE: 0.01948 | val MSE: 0.02310 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 93/120 | train MSE: 0.01948 | val MSE: 0.02323 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 94/120 | train MSE: 0.01951 | val MSE: 0.02331 | val PSNR: 17.05 дБ | 8 с
+[ 30] Эпоха 95/120 | train MSE: 0.01951 | val MSE: 0.02327 | val PSNR: 17.06 дБ | 9 с
+[ 30] Эпоха 96/120 | train MSE: 0.01953 | val MSE: 0.02304 | val PSNR: 17.12 дБ | 9 с
+[ 30] Эпоха 97/120 | train MSE: 0.01955 | val MSE: 0.02302 | val PSNR: 17.12 дБ | 9 с
+[ 30] Эпоха 98/120 | train MSE: 0.01951 | val MSE: 0.02313 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 99/120 | train MSE: 0.01954 | val MSE: 0.02326 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 100/120 | train MSE: 0.01948 | val MSE: 0.02352 | val PSNR: 17.00 дБ | 9 с
+[ 30] Эпоха 101/120 | train MSE: 0.01958 | val MSE: 0.02346 | val PSNR: 17.03 дБ | 9 с
+[ 30] Эпоха 102/120 | train MSE: 0.01950 | val MSE: 0.02322 | val PSNR: 17.09 дБ | 9 с
+[ 30] Эпоха 103/120 | train MSE: 0.01947 | val MSE: 0.02308 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 104/120 | train MSE: 0.01953 | val MSE: 0.02317 | val PSNR: 17.08 дБ | 9 с
+[ 30] Эпоха 105/120 | train MSE: 0.01955 | val MSE: 0.02353 | val PSNR: 17.01 дБ | 9 с
+[ 30] Эпоха 106/120 | train MSE: 0.01952 | val MSE: 0.02332 | val PSNR: 17.05 дБ | 9 с
+[ 30] Эпоха 107/120 | train MSE: 0.01952 | val MSE: 0.02288 | val PSNR: 17.14 дБ | 9 с
+[ 30] Эпоха 108/120 | train MSE: 0.01948 | val MSE: 0.02281 | val PSNR: 17.16 дБ | 9 с
+[ 30] Эпоха 109/120 | train MSE: 0.01949 | val MSE: 0.02314 | val PSNR: 17.11 дБ | 9 с
+[ 30] Эпоха 110/120 | train MSE: 0.01954 | val MSE: 0.02316 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 111/120 | train MSE: 0.01952 | val MSE: 0.02310 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 112/120 | train MSE: 0.01954 | val MSE: 0.02317 | val PSNR: 17.10 дБ | 9 с
+[ 30] Эпоха 113/120 | train MSE: 0.01946 | val MSE: 0.02321 | val PSNR: 17.09 дБ | 10 с
+[ 30] Эпоха 114/120 | train MSE: 0.01951 | val MSE: 0.02284 | val PSNR: 17.14 дБ | 10 с
+[ 30] Эпоха 115/120 | train MSE: 0.01954 | val MSE: 0.02282 | val PSNR: 17.16 дБ | 9 с
+[ 30] Эпоха 116/120 | train MSE: 0.01952 | val MSE: 0.02286 | val PSNR: 17.15 дБ | 9 с
+[ 30] Эпоха 117/120 | train MSE: 0.01948 | val MSE: 0.02335 | val PSNR: 17.06 дБ | 9 с
+[ 30] Эпоха 118/120 | train MSE: 0.01954 | val MSE: 0.02330 | val PSNR: 17.07 дБ | 9 с
+[ 30] Эпоха 119/120 | train MSE: 0.01949 | val MSE: 0.02302 | val PSNR: 17.13 дБ | 9 с
+[ 30] Эпоха 120/120 | train MSE: 0.01955 | val MSE: 0.02320 | val PSNR: 17.09 дБ | 9 с
+
+===== LATENT_DIM = 60 =====
+[ 60] Эпоха  1/120 | train MSE: 0.05459 | val MSE: 0.03974 | val PSNR: 14.44 дБ | 9 с
+[ 60] Эпоха  2/120 | train MSE: 0.03372 | val MSE: 0.03147 | val PSNR: 15.54 дБ | 9 с
+[ 60] Эпоха  3/120 | train MSE: 0.02893 | val MSE: 0.03095 | val PSNR: 15.56 дБ | 9 с
+[ 60] Эпоха  4/120 | train MSE: 0.02731 | val MSE: 0.02677 | val PSNR: 16.29 дБ | 9 с
+[ 60] Эпоха  5/120 | train MSE: 0.02428 | val MSE: 0.02338 | val PSNR: 16.86 дБ | 9 с
+[ 60] Эпоха  6/120 | train MSE: 0.02193 | val MSE: 0.02338 | val PSNR: 16.83 дБ | 9 с
+[ 60] Эпоха  7/120 | train MSE: 0.02109 | val MSE: 0.02514 | val PSNR: 16.45 дБ | 9 с
+[ 60] Эпоха  8/120 | train MSE: 0.02081 | val MSE: 0.02068 | val PSNR: 17.44 дБ | 9 с
+[ 60] Эпоха  9/120 | train MSE: 0.01984 | val MSE: 0.02306 | val PSNR: 16.89 дБ | 9 с
+[ 60] Эпоха 10/120 | train MSE: 0.01977 | val MSE: 0.02045 | val PSNR: 17.51 дБ | 9 с
+[ 60] Эпоха 11/120 | train MSE: 0.01925 | val MSE: 0.01994 | val PSNR: 17.62 дБ | 9 с
+[ 60] Эпоха 12/120 | train MSE: 0.01887 | val MSE: 0.01977 | val PSNR: 17.66 дБ | 9 с
+[ 60] Эпоха 13/120 | train MSE: 0.01884 | val MSE: 0.01996 | val PSNR: 17.61 дБ | 9 с
+[ 60] Эпоха 14/120 | train MSE: 0.01841 | val MSE: 0.02420 | val PSNR: 16.65 дБ | 9 с
+[ 60] Эпоха 15/120 | train MSE: 0.01914 | val MSE: 0.01911 | val PSNR: 17.84 дБ | 9 с
+[ 60] Эпоха 16/120 | train MSE: 0.01822 | val MSE: 0.02286 | val PSNR: 16.92 дБ | 9 с
+[ 60] Эпоха 17/120 | train MSE: 0.01852 | val MSE: 0.01918 | val PSNR: 17.83 дБ | 9 с
+[ 60] Эпоха 18/120 | train MSE: 0.01797 | val MSE: 0.01872 | val PSNR: 17.95 дБ | 9 с
+[ 60] Эпоха 19/120 | train MSE: 0.01765 | val MSE: 0.02156 | val PSNR: 17.23 дБ | 9 с
+[ 60] Эпоха 20/120 | train MSE: 0.01805 | val MSE: 0.01963 | val PSNR: 17.72 дБ | 9 с
+[ 60] Эпоха 21/120 | train MSE: 0.01785 | val MSE: 0.02027 | val PSNR: 17.56 дБ | 9 с
+[ 60] Эпоха 22/120 | train MSE: 0.01737 | val MSE: 0.01890 | val PSNR: 17.92 дБ | 9 с
+[ 60] Эпоха 23/120 | train MSE: 0.01686 | val MSE: 0.01917 | val PSNR: 17.86 дБ | 9 с
+[ 60] Эпоха 24/120 | train MSE: 0.01722 | val MSE: 0.02149 | val PSNR: 17.27 дБ | 9 с
+[ 60] Эпоха 25/120 | train MSE: 0.01716 | val MSE: 0.01887 | val PSNR: 17.95 дБ | 9 с
+[ 60] Эпоха 26/120 | train MSE: 0.01657 | val MSE: 0.01880 | val PSNR: 17.98 дБ | 9 с
+[ 60] Эпоха 27/120 | train MSE: 0.01638 | val MSE: 0.01852 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 28/120 | train MSE: 0.01633 | val MSE: 0.01817 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 29/120 | train MSE: 0.01612 | val MSE: 0.01823 | val PSNR: 18.13 дБ | 9 с
+[ 60] Эпоха 30/120 | train MSE: 0.01613 | val MSE: 0.01850 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 31/120 | train MSE: 0.01613 | val MSE: 0.01860 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 32/120 | train MSE: 0.01619 | val MSE: 0.01855 | val PSNR: 18.06 дБ | 9 с
+[ 60] Эпоха 33/120 | train MSE: 0.01589 | val MSE: 0.01840 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 34/120 | train MSE: 0.01584 | val MSE: 0.01824 | val PSNR: 18.13 дБ | 9 с
+[ 60] Эпоха 35/120 | train MSE: 0.01577 | val MSE: 0.01841 | val PSNR: 18.10 дБ | 9 с
+[ 60] Эпоха 36/120 | train MSE: 0.01578 | val MSE: 0.01837 | val PSNR: 18.11 дБ | 9 с
+[ 60] Эпоха 37/120 | train MSE: 0.01571 | val MSE: 0.01818 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 38/120 | train MSE: 0.01567 | val MSE: 0.01817 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 39/120 | train MSE: 0.01563 | val MSE: 0.01841 | val PSNR: 18.10 дБ | 9 с
+[ 60] Эпоха 40/120 | train MSE: 0.01563 | val MSE: 0.01833 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 41/120 | train MSE: 0.01561 | val MSE: 0.01828 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 42/120 | train MSE: 0.01555 | val MSE: 0.01823 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 43/120 | train MSE: 0.01568 | val MSE: 0.01860 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 44/120 | train MSE: 0.01562 | val MSE: 0.01857 | val PSNR: 18.05 дБ | 9 с
+[ 60] Эпоха 45/120 | train MSE: 0.01551 | val MSE: 0.01865 | val PSNR: 18.02 дБ | 9 с
+[ 60] Эпоха 46/120 | train MSE: 0.01558 | val MSE: 0.01818 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 47/120 | train MSE: 0.01554 | val MSE: 0.01844 | val PSNR: 18.11 дБ | 9 с
+[ 60] Эпоха 48/120 | train MSE: 0.01552 | val MSE: 0.01827 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 49/120 | train MSE: 0.01553 | val MSE: 0.01831 | val PSNR: 18.13 дБ | 9 с
+[ 60] Эпоха 50/120 | train MSE: 0.01557 | val MSE: 0.01824 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 51/120 | train MSE: 0.01563 | val MSE: 0.01872 | val PSNR: 18.03 дБ | 9 с
+[ 60] Эпоха 52/120 | train MSE: 0.01554 | val MSE: 0.01832 | val PSNR: 18.13 дБ | 9 с
+[ 60] Эпоха 53/120 | train MSE: 0.01550 | val MSE: 0.01836 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 54/120 | train MSE: 0.01554 | val MSE: 0.01844 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 55/120 | train MSE: 0.01548 | val MSE: 0.01872 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 56/120 | train MSE: 0.01546 | val MSE: 0.01824 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 57/120 | train MSE: 0.01550 | val MSE: 0.01823 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 58/120 | train MSE: 0.01551 | val MSE: 0.01858 | val PSNR: 18.07 дБ | 9 с
+[ 60] Эпоха 59/120 | train MSE: 0.01558 | val MSE: 0.01841 | val PSNR: 18.10 дБ | 9 с
+[ 60] Эпоха 60/120 | train MSE: 0.01557 | val MSE: 0.01850 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 61/120 | train MSE: 0.01555 | val MSE: 0.01836 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 62/120 | train MSE: 0.01551 | val MSE: 0.01831 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 63/120 | train MSE: 0.01551 | val MSE: 0.01817 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 64/120 | train MSE: 0.01549 | val MSE: 0.01837 | val PSNR: 18.11 дБ | 9 с
+[ 60] Эпоха 65/120 | train MSE: 0.01545 | val MSE: 0.01858 | val PSNR: 18.07 дБ | 9 с
+[ 60] Эпоха 66/120 | train MSE: 0.01554 | val MSE: 0.01866 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 67/120 | train MSE: 0.01557 | val MSE: 0.01891 | val PSNR: 17.98 дБ | 9 с
+[ 60] Эпоха 68/120 | train MSE: 0.01552 | val MSE: 0.01900 | val PSNR: 17.95 дБ | 9 с
+[ 60] Эпоха 69/120 | train MSE: 0.01554 | val MSE: 0.01865 | val PSNR: 18.03 дБ | 9 с
+[ 60] Эпоха 70/120 | train MSE: 0.01551 | val MSE: 0.01850 | val PSNR: 18.06 дБ | 9 с
+[ 60] Эпоха 71/120 | train MSE: 0.01549 | val MSE: 0.01876 | val PSNR: 18.02 дБ | 9 с
+[ 60] Эпоха 72/120 | train MSE: 0.01549 | val MSE: 0.01824 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 73/120 | train MSE: 0.01550 | val MSE: 0.01843 | val PSNR: 18.10 дБ | 9 с
+[ 60] Эпоха 74/120 | train MSE: 0.01547 | val MSE: 0.01836 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 75/120 | train MSE: 0.01551 | val MSE: 0.01821 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 76/120 | train MSE: 0.01551 | val MSE: 0.01885 | val PSNR: 17.98 дБ | 9 с
+[ 60] Эпоха 77/120 | train MSE: 0.01551 | val MSE: 0.01878 | val PSNR: 18.02 дБ | 9 с
+[ 60] Эпоха 78/120 | train MSE: 0.01549 | val MSE: 0.01834 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 79/120 | train MSE: 0.01550 | val MSE: 0.01904 | val PSNR: 17.95 дБ | 9 с
+[ 60] Эпоха 80/120 | train MSE: 0.01548 | val MSE: 0.01846 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 81/120 | train MSE: 0.01549 | val MSE: 0.01833 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 82/120 | train MSE: 0.01553 | val MSE: 0.01911 | val PSNR: 17.92 дБ | 9 с
+[ 60] Эпоха 83/120 | train MSE: 0.01551 | val MSE: 0.01831 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 84/120 | train MSE: 0.01557 | val MSE: 0.01966 | val PSNR: 17.78 дБ | 9 с
+[ 60] Эпоха 85/120 | train MSE: 0.01557 | val MSE: 0.01833 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 86/120 | train MSE: 0.01551 | val MSE: 0.01891 | val PSNR: 17.98 дБ | 9 с
+[ 60] Эпоха 87/120 | train MSE: 0.01547 | val MSE: 0.01844 | val PSNR: 18.08 дБ | 9 с
+[ 60] Эпоха 88/120 | train MSE: 0.01555 | val MSE: 0.01852 | val PSNR: 18.07 дБ | 9 с
+[ 60] Эпоха 89/120 | train MSE: 0.01553 | val MSE: 0.01830 | val PSNR: 18.13 дБ | 9 с
+[ 60] Эпоха 90/120 | train MSE: 0.01547 | val MSE: 0.01826 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 91/120 | train MSE: 0.01553 | val MSE: 0.01856 | val PSNR: 18.05 дБ | 9 с
+[ 60] Эпоха 92/120 | train MSE: 0.01545 | val MSE: 0.01852 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 93/120 | train MSE: 0.01547 | val MSE: 0.01847 | val PSNR: 18.07 дБ | 9 с
+[ 60] Эпоха 94/120 | train MSE: 0.01548 | val MSE: 0.01842 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 95/120 | train MSE: 0.01549 | val MSE: 0.01849 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 96/120 | train MSE: 0.01552 | val MSE: 0.01820 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 97/120 | train MSE: 0.01554 | val MSE: 0.01844 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 98/120 | train MSE: 0.01552 | val MSE: 0.01822 | val PSNR: 18.16 дБ | 9 с
+[ 60] Эпоха 99/120 | train MSE: 0.01547 | val MSE: 0.01885 | val PSNR: 18.00 дБ | 9 с
+[ 60] Эпоха 100/120 | train MSE: 0.01554 | val MSE: 0.01862 | val PSNR: 18.05 дБ | 9 с
+[ 60] Эпоха 101/120 | train MSE: 0.01554 | val MSE: 0.01827 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 102/120 | train MSE: 0.01551 | val MSE: 0.01826 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 103/120 | train MSE: 0.01551 | val MSE: 0.01844 | val PSNR: 18.11 дБ | 9 с
+[ 60] Эпоха 104/120 | train MSE: 0.01550 | val MSE: 0.01830 | val PSNR: 18.13 дБ | 8 с
+[ 60] Эпоха 105/120 | train MSE: 0.01555 | val MSE: 0.01863 | val PSNR: 18.04 дБ | 9 с
+[ 60] Эпоха 106/120 | train MSE: 0.01550 | val MSE: 0.01824 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 107/120 | train MSE: 0.01549 | val MSE: 0.01843 | val PSNR: 18.09 дБ | 9 с
+[ 60] Эпоха 108/120 | train MSE: 0.01554 | val MSE: 0.01903 | val PSNR: 17.92 дБ | 9 с
+[ 60] Эпоха 109/120 | train MSE: 0.01549 | val MSE: 0.01824 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 110/120 | train MSE: 0.01548 | val MSE: 0.01877 | val PSNR: 18.02 дБ | 9 с
+[ 60] Эпоха 111/120 | train MSE: 0.01546 | val MSE: 0.01839 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 112/120 | train MSE: 0.01549 | val MSE: 0.01843 | val PSNR: 18.10 дБ | 9 с
+[ 60] Эпоха 113/120 | train MSE: 0.01545 | val MSE: 0.01827 | val PSNR: 18.14 дБ | 9 с
+[ 60] Эпоха 114/120 | train MSE: 0.01550 | val MSE: 0.01870 | val PSNR: 18.03 дБ | 9 с
+[ 60] Эпоха 115/120 | train MSE: 0.01552 | val MSE: 0.01839 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 116/120 | train MSE: 0.01549 | val MSE: 0.01833 | val PSNR: 18.12 дБ | 9 с
+[ 60] Эпоха 117/120 | train MSE: 0.01553 | val MSE: 0.01823 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 118/120 | train MSE: 0.01550 | val MSE: 0.01827 | val PSNR: 18.15 дБ | 9 с
+[ 60] Эпоха 119/120 | train MSE: 0.01552 | val MSE: 0.01890 | val PSNR: 17.98 дБ | 9 с
+[ 60] Эпоха 120/120 | train MSE: 0.01553 | val MSE: 0.01851 | val PSNR: 18.09 дБ | 9 с
+
+===== LATENT_DIM = 120 =====
+[120] Эпоха  1/120 | train MSE: 0.05542 | val MSE: 0.04608 | val PSNR: 13.78 дБ | 9 с
+[120] Эпоха  2/120 | train MSE: 0.03439 | val MSE: 0.03655 | val PSNR: 14.87 дБ | 9 с
+[120] Эпоха  3/120 | train MSE: 0.02937 | val MSE: 0.02834 | val PSNR: 16.04 дБ | 9 с
+[120] Эпоха  4/120 | train MSE: 0.02533 | val MSE: 0.02938 | val PSNR: 15.80 дБ | 9 с
+[120] Эпоха  5/120 | train MSE: 0.02173 | val MSE: 0.02167 | val PSNR: 17.21 дБ | 9 с
+[120] Эпоха  6/120 | train MSE: 0.01960 | val MSE: 0.02758 | val PSNR: 16.05 дБ | 9 с
+[120] Эпоха  7/120 | train MSE: 0.01940 | val MSE: 0.01947 | val PSNR: 17.71 дБ | 9 с
+[120] Эпоха  8/120 | train MSE: 0.01777 | val MSE: 0.02045 | val PSNR: 17.48 дБ | 9 с
+[120] Эпоха  9/120 | train MSE: 0.01716 | val MSE: 0.01714 | val PSNR: 18.32 дБ | 9 с
+[120] Эпоха 10/120 | train MSE: 0.01606 | val MSE: 0.01977 | val PSNR: 17.60 дБ | 9 с
+[120] Эпоха 11/120 | train MSE: 0.01640 | val MSE: 0.01859 | val PSNR: 17.87 дБ | 9 с
+[120] Эпоха 12/120 | train MSE: 0.01629 | val MSE: 0.01786 | val PSNR: 18.09 дБ | 9 с
+[120] Эпоха 13/120 | train MSE: 0.01547 | val MSE: 0.01684 | val PSNR: 18.36 дБ | 9 с
+[120] Эпоха 14/120 | train MSE: 0.01488 | val MSE: 0.01571 | val PSNR: 18.75 дБ | 9 с
+[120] Эпоха 15/120 | train MSE: 0.01460 | val MSE: 0.01668 | val PSNR: 18.43 дБ | 9 с
+[120] Эпоха 16/120 | train MSE: 0.01443 | val MSE: 0.01733 | val PSNR: 18.24 дБ | 9 с
+[120] Эпоха 17/120 | train MSE: 0.01451 | val MSE: 0.01813 | val PSNR: 18.03 дБ | 9 с
+[120] Эпоха 18/120 | train MSE: 0.01460 | val MSE: 0.02059 | val PSNR: 17.40 дБ | 9 с
+[120] Эпоха 19/120 | train MSE: 0.01417 | val MSE: 0.01480 | val PSNR: 19.06 дБ | 9 с
+[120] Эпоха 20/120 | train MSE: 0.01315 | val MSE: 0.01470 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 21/120 | train MSE: 0.01307 | val MSE: 0.01527 | val PSNR: 18.89 дБ | 9 с
+[120] Эпоха 22/120 | train MSE: 0.01289 | val MSE: 0.01473 | val PSNR: 19.09 дБ | 9 с
+[120] Эпоха 23/120 | train MSE: 0.01275 | val MSE: 0.01701 | val PSNR: 18.33 дБ | 9 с
+[120] Эпоха 24/120 | train MSE: 0.01336 | val MSE: 0.01498 | val PSNR: 18.98 дБ | 9 с
+[120] Эпоха 25/120 | train MSE: 0.01233 | val MSE: 0.01573 | val PSNR: 18.74 дБ | 9 с
+[120] Эпоха 26/120 | train MSE: 0.01250 | val MSE: 0.01528 | val PSNR: 18.91 дБ | 9 с
+[120] Эпоха 27/120 | train MSE: 0.01227 | val MSE: 0.01456 | val PSNR: 19.14 дБ | 9 с
+[120] Эпоха 28/120 | train MSE: 0.01216 | val MSE: 0.01471 | val PSNR: 19.08 дБ | 9 с
+[120] Эпоха 29/120 | train MSE: 0.01197 | val MSE: 0.01493 | val PSNR: 19.02 дБ | 9 с
+[120] Эпоха 30/120 | train MSE: 0.01204 | val MSE: 0.01432 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 31/120 | train MSE: 0.01181 | val MSE: 0.01434 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 32/120 | train MSE: 0.01166 | val MSE: 0.01459 | val PSNR: 19.12 дБ | 9 с
+[120] Эпоха 33/120 | train MSE: 0.01180 | val MSE: 0.01520 | val PSNR: 18.87 дБ | 9 с
+[120] Эпоха 34/120 | train MSE: 0.01181 | val MSE: 0.01481 | val PSNR: 19.06 дБ | 9 с
+[120] Эпоха 35/120 | train MSE: 0.01143 | val MSE: 0.01447 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 36/120 | train MSE: 0.01145 | val MSE: 0.01468 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 37/120 | train MSE: 0.01137 | val MSE: 0.01463 | val PSNR: 19.09 дБ | 9 с
+[120] Эпоха 38/120 | train MSE: 0.01132 | val MSE: 0.01438 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 39/120 | train MSE: 0.01117 | val MSE: 0.01444 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 40/120 | train MSE: 0.01112 | val MSE: 0.01441 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 41/120 | train MSE: 0.01114 | val MSE: 0.01488 | val PSNR: 19.04 дБ | 9 с
+[120] Эпоха 42/120 | train MSE: 0.01109 | val MSE: 0.01467 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 43/120 | train MSE: 0.01107 | val MSE: 0.01437 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 44/120 | train MSE: 0.01100 | val MSE: 0.01462 | val PSNR: 19.13 дБ | 9 с
+[120] Эпоха 45/120 | train MSE: 0.01100 | val MSE: 0.01443 | val PSNR: 19.18 дБ | 9 с
+[120] Эпоха 46/120 | train MSE: 0.01101 | val MSE: 0.01457 | val PSNR: 19.15 дБ | 9 с
+[120] Эпоха 47/120 | train MSE: 0.01099 | val MSE: 0.01427 | val PSNR: 19.24 дБ | 9 с
+[120] Эпоха 48/120 | train MSE: 0.01092 | val MSE: 0.01447 | val PSNR: 19.18 дБ | 9 с
+[120] Эпоха 49/120 | train MSE: 0.01102 | val MSE: 0.01586 | val PSNR: 18.69 дБ | 9 с
+[120] Эпоха 50/120 | train MSE: 0.01092 | val MSE: 0.01480 | val PSNR: 19.04 дБ | 9 с
+[120] Эпоха 51/120 | train MSE: 0.01096 | val MSE: 0.01421 | val PSNR: 19.26 дБ | 9 с
+[120] Эпоха 52/120 | train MSE: 0.01095 | val MSE: 0.01434 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 53/120 | train MSE: 0.01093 | val MSE: 0.01438 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 54/120 | train MSE: 0.01091 | val MSE: 0.01436 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 55/120 | train MSE: 0.01091 | val MSE: 0.01455 | val PSNR: 19.13 дБ | 9 с
+[120] Эпоха 56/120 | train MSE: 0.01087 | val MSE: 0.01441 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 57/120 | train MSE: 0.01095 | val MSE: 0.01441 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 58/120 | train MSE: 0.01090 | val MSE: 0.01439 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 59/120 | train MSE: 0.01087 | val MSE: 0.01446 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 60/120 | train MSE: 0.01090 | val MSE: 0.01467 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 61/120 | train MSE: 0.01086 | val MSE: 0.01434 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 62/120 | train MSE: 0.01093 | val MSE: 0.01432 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 63/120 | train MSE: 0.01083 | val MSE: 0.01499 | val PSNR: 19.01 дБ | 9 с
+[120] Эпоха 64/120 | train MSE: 0.01089 | val MSE: 0.01441 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 65/120 | train MSE: 0.01087 | val MSE: 0.01482 | val PSNR: 19.07 дБ | 9 с
+[120] Эпоха 66/120 | train MSE: 0.01096 | val MSE: 0.01529 | val PSNR: 18.90 дБ | 9 с
+[120] Эпоха 67/120 | train MSE: 0.01088 | val MSE: 0.01430 | val PSNR: 19.23 дБ | 9 с
+[120] Эпоха 68/120 | train MSE: 0.01088 | val MSE: 0.01442 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 69/120 | train MSE: 0.01088 | val MSE: 0.01461 | val PSNR: 19.14 дБ | 9 с
+[120] Эпоха 70/120 | train MSE: 0.01090 | val MSE: 0.01496 | val PSNR: 18.97 дБ | 9 с
+[120] Эпоха 71/120 | train MSE: 0.01082 | val MSE: 0.01445 | val PSNR: 19.18 дБ | 9 с
+[120] Эпоха 72/120 | train MSE: 0.01087 | val MSE: 0.01444 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 73/120 | train MSE: 0.01095 | val MSE: 0.01510 | val PSNR: 18.96 дБ | 9 с
+[120] Эпоха 74/120 | train MSE: 0.01087 | val MSE: 0.01482 | val PSNR: 19.06 дБ | 9 с
+[120] Эпоха 75/120 | train MSE: 0.01086 | val MSE: 0.01440 | val PSNR: 19.18 дБ | 9 с
+[120] Эпоха 76/120 | train MSE: 0.01091 | val MSE: 0.01472 | val PSNR: 19.09 дБ | 9 с
+[120] Эпоха 77/120 | train MSE: 0.01086 | val MSE: 0.01452 | val PSNR: 19.15 дБ | 9 с
+[120] Эпоха 78/120 | train MSE: 0.01090 | val MSE: 0.01473 | val PSNR: 19.09 дБ | 9 с
+[120] Эпоха 79/120 | train MSE: 0.01086 | val MSE: 0.01438 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 80/120 | train MSE: 0.01089 | val MSE: 0.01442 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 81/120 | train MSE: 0.01089 | val MSE: 0.01454 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 82/120 | train MSE: 0.01087 | val MSE: 0.01437 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 83/120 | train MSE: 0.01095 | val MSE: 0.01430 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 84/120 | train MSE: 0.01097 | val MSE: 0.01427 | val PSNR: 19.24 дБ | 9 с
+[120] Эпоха 85/120 | train MSE: 0.01089 | val MSE: 0.01445 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 86/120 | train MSE: 0.01087 | val MSE: 0.01429 | val PSNR: 19.24 дБ | 9 с
+[120] Эпоха 87/120 | train MSE: 0.01087 | val MSE: 0.01435 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 88/120 | train MSE: 0.01083 | val MSE: 0.01441 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 89/120 | train MSE: 0.01084 | val MSE: 0.01471 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 90/120 | train MSE: 0.01084 | val MSE: 0.01454 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 91/120 | train MSE: 0.01088 | val MSE: 0.01454 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 92/120 | train MSE: 0.01093 | val MSE: 0.01447 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 93/120 | train MSE: 0.01088 | val MSE: 0.01428 | val PSNR: 19.24 дБ | 9 с
+[120] Эпоха 94/120 | train MSE: 0.01088 | val MSE: 0.01452 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 95/120 | train MSE: 0.01087 | val MSE: 0.01443 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 96/120 | train MSE: 0.01086 | val MSE: 0.01448 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 97/120 | train MSE: 0.01087 | val MSE: 0.01499 | val PSNR: 18.99 дБ | 9 с
+[120] Эпоха 98/120 | train MSE: 0.01089 | val MSE: 0.01461 | val PSNR: 19.13 дБ | 9 с
+[120] Эпоха 99/120 | train MSE: 0.01084 | val MSE: 0.01435 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 100/120 | train MSE: 0.01082 | val MSE: 0.01436 | val PSNR: 19.21 дБ | 9 с
+[120] Эпоха 101/120 | train MSE: 0.01086 | val MSE: 0.01432 | val PSNR: 19.23 дБ | 9 с
+[120] Эпоха 102/120 | train MSE: 0.01084 | val MSE: 0.01498 | val PSNR: 18.98 дБ | 9 с
+[120] Эпоха 103/120 | train MSE: 0.01088 | val MSE: 0.01438 | val PSNR: 19.19 дБ | 9 с
+[120] Эпоха 104/120 | train MSE: 0.01088 | val MSE: 0.01449 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 105/120 | train MSE: 0.01088 | val MSE: 0.01452 | val PSNR: 19.16 дБ | 9 с
+[120] Эпоха 106/120 | train MSE: 0.01088 | val MSE: 0.01442 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 107/120 | train MSE: 0.01088 | val MSE: 0.01452 | val PSNR: 19.15 дБ | 9 с
+[120] Эпоха 108/120 | train MSE: 0.01089 | val MSE: 0.01447 | val PSNR: 19.18 дБ | 9 с
+[120] Эпоха 109/120 | train MSE: 0.01086 | val MSE: 0.01476 | val PSNR: 19.07 дБ | 9 с
+[120] Эпоха 110/120 | train MSE: 0.01083 | val MSE: 0.01440 | val PSNR: 19.20 дБ | 9 с
+[120] Эпоха 111/120 | train MSE: 0.01092 | val MSE: 0.01541 | val PSNR: 18.85 дБ | 9 с
+[120] Эпоха 112/120 | train MSE: 0.01084 | val MSE: 0.01466 | val PSNR: 19.12 дБ | 9 с
+[120] Эпоха 113/120 | train MSE: 0.01087 | val MSE: 0.01436 | val PSNR: 19.22 дБ | 9 с
+[120] Эпоха 114/120 | train MSE: 0.01087 | val MSE: 0.01453 | val PSNR: 19.15 дБ | 9 с
+[120] Эпоха 115/120 | train MSE: 0.01086 | val MSE: 0.01467 | val PSNR: 19.10 дБ | 9 с
+[120] Эпоха 116/120 | train MSE: 0.01090 | val MSE: 0.01489 | val PSNR: 19.03 дБ | 9 с
+[120] Эпоха 117/120 | train MSE: 0.01090 | val MSE: 0.01476 | val PSNR: 19.09 дБ | 9 с
+[120] Эпоха 118/120 | train MSE: 0.01084 | val MSE: 0.01447 | val PSNR: 19.17 дБ | 9 с
+[120] Эпоха 119/120 | train MSE: 0.01087 | val MSE: 0.01448 | val PSNR: 19.15 дБ | 9 с
+[120] Эпоха 120/120 | train MSE: 0.01086 | val MSE: 0.01446 | val PSNR: 19.18 дБ | 9 с
+
+===== ИТОГИ ЗАДАНИЯ 5 (тестовая выборка) =====
+Признаков | Test MSE | Test PSNR, дБ
+       30 | 0.02190  | 17.23
+       60 | 0.01746  | 18.22
+      120 | 0.01377  | 19.29
+Средняя картинка: MSE = 0.09391, PSNR = 10.86 дБ
+
+===== ЗАДАНИЕ 7 =====
+Картинка 1: test_ds[0], класс Faces
+Картинка 2: test_ds[1], класс pagoda
+
+30 признаков:
+   α   | MSE до 1 | MSE до 2
+ 1.000 | 0.02970  | 0.21779
+ 0.875 | 0.03110  | 0.18294
+ 0.750 | 0.04081  | 0.15021
+ 0.625 | 0.06040  | 0.11948
+ 0.500 | 0.08913  | 0.08967
+ 0.375 | 0.12266  | 0.06558
+ 0.250 | 0.15146  | 0.04899
+ 0.125 | 0.17843  | 0.03845
+ 0.000 | 0.20543  | 0.03580
+
+60 признаков:
+   α   | MSE до 1 | MSE до 2
+ 1.000 | 0.01965  | 0.22630
+ 0.875 | 0.02208  | 0.18058
+ 0.750 | 0.03477  | 0.13788
+ 0.625 | 0.05760  | 0.10056
+ 0.500 | 0.08906  | 0.07034
+ 0.375 | 0.12509  | 0.04886
+ 0.250 | 0.15994  | 0.03630
+ 0.125 | 0.18907  | 0.03050
+ 0.000 | 0.21228  | 0.02915
+
+120 признаков:
+   α   | MSE до 1 | MSE до 2
+ 1.000 | 0.01543  | 0.22642
+ 0.875 | 0.01890  | 0.18115
+ 0.750 | 0.03128  | 0.13922
+ 0.625 | 0.05397  | 0.10130
+ 0.500 | 0.08643  | 0.06890
+ 0.375 | 0.12417  | 0.04515
+ 0.250 | 0.16051  | 0.03080
+ 0.125 | 0.19182  | 0.02331
+ 0.000 | 0.21946  | 0.02100
+
+Готово! Все результаты в папке results-120epochs
